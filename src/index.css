@@ -1,0 +1,71 @@
+
+/* Animated e-commerce button styles */
+
+.animated-btn {
+  position: relative;
+  overflow: hidden;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+}
+.animated-btn .btn-bg {
+  position: absolute;
+  left: 0; top: 0; right: 0; bottom: 0;
+  z-index: 0;
+  background: linear-gradient(120deg, rgba(37,99,235,0.18) 0%, rgba(37,99,235,0.12) 100%), linear-gradient(180deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.18) 40%, transparent 100%);
+  opacity: 0.95;
+  transition: opacity 0.3s;
+  box-shadow: 0 4px 24px 0 rgba(37,99,235,0.10);
+  border-radius: 1em;
+  border: 1.5px solid rgba(37,99,235,0.18);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+}
+.animated-btn.add-btn .btn-bg {
+  background: linear-gradient(120deg, rgba(37,99,235,0.18) 0%, rgba(37,99,235,0.12) 100%), linear-gradient(180deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.18) 40%, transparent 100%);
+}
+.animated-btn.remove-btn .btn-bg {
+  background: linear-gradient(120deg, rgba(211,47,47,0.18) 0%, rgba(211,47,47,0.12) 100%), linear-gradient(180deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.18) 40%, transparent 100%), #d32f2f;
+}
+.animated-btn:hover .btn-bg {
+  opacity: 1;
+}
+.animated-btn .btn-text {
+  position: relative;
+  z-index: 1;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.03em;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.10);
+  transition: color 0.2s;
+}
+.animated-btn.add-btn .btn-text {
+  color: #111;
+  text-shadow: 0 1px 8px #4f8cff22;
+}
+.animated-btn.remove-btn .btn-text {
+  color: #111;
+  text-shadow: 0 1px 8px #ff4f4f22;
+}
+.animated-btn:active {
+  transform: scale(0.97);
+  box-shadow: 0 1px 8px rgba(0,0,0,0.18);
+}
+@import "tailwindcss";
+
+body {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cookie-regular {
+  font-family: "Cookie", cursive;
+  font-weight: 800;
+  font-size: 35px;
+  font-style: normal;
+}
+
