@@ -1,31 +1,29 @@
-Store with Cart and Product Page functionality
 
-A modern, responsive e-commerce front-end application built with React, demonstrating core e-commerce functionalities from product browsing to a persistent shopping cart.
+# 🛒 Store Cart
 
-✨ Features
-Modern UI/UX: Clean, responsive, and interactive user interface with hover effects and a professional look.
+A modern, responsive e-commerce front-end built with React. Browse products, view details, and manage your cart with a beautiful UI and seamless navigation.
 
-Product Catalog: Fetches and displays a grid of products from the Fake Store API.
+## ✨ Features
+- **Modern UI/UX:** Clean, responsive, and interactive design with hover effects.
+- **Product Catalog:** Browse products fetched from the Fake Store API.
+- **Product Detail Page:** View detailed info for each product.
+- **Persistent Shopping Cart:** Add, remove, and update items. Cart state is persisted via a mock API.
+- **Seamless Navigation:** Powered by React Router for a smooth SPA experience.
+- **Component-Based Architecture:** Reusable components for maintainability.
 
-Product Detail Page: A dedicated page for each product, showing detailed information.
+## 🚀 Live Demo
+[Live Demo](#) https://store-router-cart.netlify.app
 
-Persistent Shopping Cart: Add, remove, and update the quantity of items in a shopping cart. Cart state is persisted using a mock API.
-
-Seamless Navigation: Uses react-router-dom for a smooth, single-page application experience.
-
-Component-Based Architecture: The application is logically split into reusable components for better maintainability.
-
-🚀 Live Demo
-Link to your live demo here!
+## 🛠️ Technologies Used
+- **React**
+- **React Router (react-router-dom)**
+- **Axios**
+- **Tailwind CSS**
+- **MockAPI**
 
 
-🛠️ Technologies Used
-React: A JavaScript library for building user interfaces.
-
-React Router (react-router-dom): For handling client-side routing.
-
-Axios: A promise-based HTTP client for making API requests.
-
-Tailwind CSS: A utility-first CSS framework for rapid UI development.
-
-MockAPI: Used for creating a mock REST API to simulate a real cart backend.
+## 🧑‍💻 Usage
+- Browse products on the home page
+- Click "View Details" for more info
+- Add or remove products from your cart
+- Cart state persists across page reloads
