@@ -1,5 +1,5 @@
 
-# 🛒 Store Cart
+# 🛒 Store with React Router functionality 
 
 A modern, responsive e-commerce front-end built with React. Browse products, view details, and manage your cart with a beautiful UI and seamless navigation.
 
@@ -12,7 +12,7 @@ A modern, responsive e-commerce front-end built with React. Browse products, vie
 - **Component-Based Architecture:** Reusable components for maintainability.
 
 ## 🚀 Live Demo
-[Live Demo](#) https://store-router-cart.netlify.app
+https://store-router-cart.netlify.app
 
 ## 🛠️ Technologies Used
 - **React**
